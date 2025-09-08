@@ -1,0 +1,5 @@
+{
+  "name": "Style Forge",
+  "description": "An application that uses AI to restyle user-uploaded portraits with different clothing and lighting options. Upload a photo, select your preferences, and generate a new look.",
+  "requestFramePermissions": []
+}
